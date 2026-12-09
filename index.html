@@ -3,20 +3,20 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nama Anda — Portfolio</title>
+  <title>made.in — Architectural Design Practice</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <!-- Navbar Glassmorphism ala Apple -->
+  <!-- Navbar Glassmorphism -->
   <header class="navbar">
     <div class="nav-container">
-      <a href="#" class="nav-logo">NamaAnda</a>
+      <a href="#" class="nav-logo">made.in</a>
       <nav class="nav-links" id="navLinks">
-        <a href="#keahlian">Keahlian</a>
-        <a href="#proyek">Proyek</a>
-        <a href="#tentang">Tentang</a>
-        <a href="#kontak" class="nav-cta">Kontak</a>
+        <a href="#pendekatan">Pendekatan</a>
+        <a href="#karya">Karya</a>
+        <a href="#studio">Studio</a>
+        <a href="#kontak" class="nav-cta">Konsultasi</a>
       </nav>
       <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu">☰</button>
     </div>
@@ -25,81 +25,110 @@
   <main>
     <!-- Hero Section -->
     <section class="hero reveal">
-      <p class="eyebrow">UI/UX Designer & Frontend Developer</p>
-      <h1 class="hero-title">Merancang produk digital yang bersih dan intuitif.</h1>
+      <p class="eyebrow">Architectural & Spatial Design Practice</p>
+      <h1 class="hero-title">Merancang ruang yang jujur, fungsional, dan selaras konteks.</h1>
       <p class="hero-subtitle">
-        Fokus pada kesederhanaan, kecepatan, dan detail pengalaman pengguna di setiap piksel.
+        made.in adalah praktik desain arsitektur independen yang berfokus pada hunian tropis kontemporer, ruang komersial, dan tata interior yang matang.
       </p>
       <div class="hero-actions">
-        <a href="#proyek" class="btn-primary">Lihat Karya</a>
-        <a href="#kontak" class="btn-secondary">Hubungi Saya &rsaquo;</a>
+        <a href="#karya" class="btn-primary">Eksplorasi Karya</a>
+        <a href="#kontak" class="btn-secondary">Diskusi Proyek &rsaquo;</a>
       </div>
     </section>
 
-    <!-- Bento Grid Section (Sorotan & Keahlian) -->
-    <section id="keahlian" class="section-gray">
+    <!-- Pendekatan & Layanan (Bento Grid) -->
+    <section id="pendekatan" class="section-gray">
       <div class="container">
-        <h2 class="section-title reveal">Dirancang dengan presisi.</h2>
+        <div class="section-header reveal">
+          <span class="card-tag">Layanan & Pendekatan</span>
+          <h2 class="section-title">Setiap garis memiliki alasan.</h2>
+        </div>
+
         <div class="bento-grid">
           <div class="bento-card bento-large reveal">
-            <span class="card-tag">UI/UX Design</span>
-            <h3>Antarmuka yang terasa alami sejak klik pertama.</h3>
-            <p>Riset pengguna, wireframing, sistem desain, hingga prototipe interaktif berstandar tinggi.</p>
+            <span class="card-tag">01 / Architecture</span>
+            <h3>Perancangan Bangunan & Hunian Kontekstual</h3>
+            <p>Mulai dari studi tapak, konsep massa bangunan, penghawaan dan pencahayaan alami, hingga gambar kerja teknis untuk pembangunan baru maupun renovasi.</p>
           </div>
           <div class="bento-card reveal">
-            <span class="card-tag">Frontend Dev</span>
-            <h3>Kode bersih & responsif.</h3>
-            <p>HTML, CSS modern, JavaScript, dan animasi halus di semua ukuran layar.</p>
+            <span class="card-tag">02 / Interior & Spatial</span>
+            <h3>Tata Ruang & Materialitas</h3>
+            <p>Perancangan interior yang mengutamakan alur aktivitas, proporsi bersih, serta pemilihan material yang tahan lama dan berkarakter.</p>
           </div>
           <div class="bento-card reveal">
-            <span class="card-tag">Performa</span>
-            <h3>Cepat tanpa kompromi.</h3>
-            <p>Optimasi aset dan struktur semantik untuk skor performa maksimal.</p>
+            <span class="card-tag">03 / Visualization</span>
+            <h3>Studi 3D & Presentasi Konsep</h3>
+            <p>Visualisasi arsitektural realistis untuk membantu Anda memvalidasi suasana ruang, pencahayaan, dan detail sebelum konstruksi dimulai.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Showcase Proyek (Alternating Full Cards) -->
-    <section id="proyek" class="section-white">
+    <!-- Selected Works (Karya Pilihan) -->
+    <section id="karya" class="section-white">
       <div class="container">
-        <h2 class="section-title reveal">Karya Pilihan.</h2>
+        <div class="section-header reveal">
+          <span class="card-tag">Selected Works</span>
+          <h2 class="section-title">Karya Pilihan.</h2>
+        </div>
 
-        <!-- Proyek 1 -->
+        <!-- Proyek 01 -->
         <article class="project-showcase reveal">
           <div class="project-info">
-            <span class="card-tag">Studi Kasus 01</span>
-            <h3>Aplikasi Manajemen Keuangan Pribadi</h3>
-            <p>Mendesain ulang alur pencatatan pengeluaran harian agar selesai dalam kurang dari 5 detik.</p>
-            <a href="#" class="btn-secondary">Baca Studi Kasus &rsaquo;</a>
+            <div class="project-meta">
+              <span>Residential</span>
+              <span>•</span>
+              <span>2026</span>
+            </div>
+            <h3>Courtyard House — Tangerang</h3>
+            <p>Hunian dua lantai dengan orientasi bukaan ke taman dalam untuk memaksimalkan sirkulasi udara silang dan cahaya alami sepanjang hari.</p>
+            <button class="btn-secondary open-modal"
+              data-title="Courtyard House"
+              data-meta="Residential • Tangerang • 2026 • Luas Bangunan 240 m²"
+              data-desc="Dirancang di atas lahan terbatas dengan pendekatan bukaan ke arah dalam (inward-looking). Penggunaan roster beton, kayu solid, dan bukaan kaca tinggi menciptakan transisi halus antara ruang keluarga dan taman tengah."
+              data-scope="Konsep Arsitektur, Denah & Tampak, Model 3D">
+              Lihat Detail Proyek &rsaquo;
+            </button>
           </div>
           <div class="project-visual">
-            <!-- Ganti div ini dengan tag <img src="assets/proyek1.png" alt="Proyek 1"> nanti -->
-            <div class="mockup-placeholder">Preview Visual Proyek 1</div>
+            <!-- Ganti div ini dengan <img src="assets/proyek-1.jpg" alt="Courtyard House"> -->
+            <div class="mockup-placeholder">Render / Foto Proyek 01 (Rasio 16:10)</div>
           </div>
         </article>
 
-        <!-- Proyek 2 (Dark Card ala Apple Pro) -->
+        <!-- Proyek 02 (Dark Card) -->
         <article class="project-showcase dark-card reveal">
           <div class="project-info">
-            <span class="card-tag">Studi Kasus 02</span>
-            <h3>Dashboard Analitik E-Commerce</h3>
-            <p>Visualisasi data real-time dengan mode gelap yang nyaman untuk pemantauan harian.</p>
-            <a href="#" class="btn-secondary light-link">Lihat Detail &rsaquo;</a>
+            <div class="project-meta">
+              <span>Commercial & Interior</span>
+              <span>•</span>
+              <span>2025</span>
+            </div>
+            <h3>Slow Bar & Coffee Space</h3>
+            <p>Eksplorasi ruang komersial berskala intim dengan palet material monokrom, pencahayaan hangat, dan alur bar terbuka.</p>
+            <button class="btn-secondary light-link open-modal"
+              data-title="Slow Bar & Coffee Space"
+              data-meta="Commercial & Interior • Jakarta • 2025 • Luas 85 m²"
+              data-desc="Fokus desain terletak pada meja bar monolitik sebagai pusat interaksi barista dan pengunjung, dipadukan dengan dinding tekstur semen ekspos dan pencahayaan tidak langsung yang tenang."
+              data-scope="Desain Interior, Pencahayaan, Detail Furnitur Custom">
+              Lihat Detail Proyek &rsaquo;
+            </button>
           </div>
           <div class="project-visual">
-            <div class="mockup-placeholder dark-placeholder">Preview Visual Proyek 2</div>
+            <!-- Ganti div ini dengan <img src="assets/proyek-2.jpg" alt="Slow Bar & Coffee Space"> -->
+            <div class="mockup-placeholder dark-placeholder">Render / Foto Proyek 02 (Rasio 16:10)</div>
           </div>
         </article>
       </div>
     </section>
 
-    <!-- Tentang Singkat -->
-    <section id="tentang" class="section-gray">
+    <!-- Tentang Studio -->
+    <section id="studio" class="section-gray">
       <div class="container narrow reveal">
-        <h2 class="section-title">Tentang Saya.</h2>
+        <span class="card-tag">Tentang made.in</span>
+        <h2 class="section-title">Praktik independen, keterlibatan penuh.</h2>
         <p class="about-text">
-          Saya adalah kreator digital yang percaya bahwa desain terbaik adalah desain yang tidak membingungkan penggunanya. Saat ini terbuka untuk peluang kerja penuh waktu maupun kolaborasi proyek lepas.
+          <strong>made.in</strong> beroperasi sebagai praktik desain arsitektur independen. Bekerja dalam skala ramping memungkinkan setiap proyek ditangani secara langsung—mulai dari diskusi awal, pengembangan konsep, hingga pendampingan visual dengan komunikasi yang transparan dan personal.
         </p>
       </div>
     </section>
@@ -108,19 +137,37 @@
   <!-- Footer & Kontak -->
   <footer id="kontak" class="footer">
     <div class="container reveal">
-      <h2>Mari bangun sesuatu yang hebat.</h2>
-      <p>Kirimkan pesan untuk diskusi proyek atau sekadar menyapa.</p>
-      <a href="mailto:emailanda@domain.com" class="btn-primary">emailanda@domain.com</a>
+      <span class="card-tag">Mulai Percakapan</span>
+      <h2>Punya rencana membangun atau menata ulang ruang?</h2>
+      <p>Terbuka untuk kolaborasi proyek residensial, komersial, interior, maupun visualisasi arsitektur.</p>
+      <div class="hero-actions">
+        <a href="mailto:halo@madein.studio" class="btn-primary">Kirim Email</a>
+        <a href="https://wa.me/6281234567890" target="_blank" rel="noopener" class="btn-secondary">WhatsApp &rsaquo;</a>
+      </div>
       <div class="footer-bottom">
-        <span>&copy; 2026 Nama Anda. Hak cipta dilindungi.</span>
+        <span>&copy; 2026 made.in — Independent Architectural Practice.</span>
         <div class="social-links">
-          <a href="#">LinkedIn</a>
-          <a href="#">GitHub</a>
-          <a href="#">Dribbble</a>
+          <a href="#" target="_blank" rel="noopener">Instagram</a>
+          <a href="#" target="_blank" rel="noopener">Behance</a>
+          <a href="#" target="_blank" rel="noopener">LinkedIn</a>
         </div>
       </div>
     </div>
   </footer>
+
+  <!-- Modal Detail Proyek -->
+  <div class="modal-overlay" id="projectModal" aria-hidden="true">
+    <div class="modal-card">
+      <button class="modal-close" id="closeModal" aria-label="Tutup">&times;</button>
+      <span class="card-tag" id="modalMeta">Metadata Proyek</span>
+      <h3 id="modalTitle">Judul Proyek</h3>
+      <p id="modalDesc" class="modal-desc">Deskripsi lengkap studi kasus arsitektur.</p>
+      <div class="modal-scope-box">
+        <span class="scope-label">Lingkup Pekerjaan</span>
+        <p id="modalScope">Konsep, 3D, Gambar Kerja</p>
+      </div>
+    </div>
+  </div>
 
   <script src="script.js"></script>
 </body>
